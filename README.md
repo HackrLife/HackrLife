@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**HackrLife/HackrLife** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## Hi there , I am Dev👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My research interests sit at the intersection of **AI and digital transformation** — 
+how AI systems are designed, evaluated, and applied at scale in real organisations.
+
+By day, I lead **AI go-to-market initiatives at Google**, working on strategy, adoption,
+and execution of AI across businesses.
+
+Outside work, my hands-on focus is **Python, data modeling, and experimentation**.
+I use GitHub as a working space for:
+- research annotations
+- Python notebooks
+- applied ML intuition
+- small tools and experiments
+
+A recurring hobby area is **football data analysis**, where I explore modeling,
+visualisation, and storytelling using real-world sports data.
+
+### Selected projects
+- 🧠 **[PaperMind](https://github.com/HackrLife/PaperMind)**  
+  Research reading, annotation, and synthesis workflows for technical papers.
+
+- 📈 **[Regression Modeling in Python](https://github.com/HackrLife/Regression-Modeling-on-Python)**  
+  Practical regression techniques with notebooks and clear explanations.
+
+- ⚙️ **[Cost, Loss & Gradient Descent](https://github.com/HackrLife/Cost-Function-Loss-Function-and-Gradient-Descent)**  
+  Intuition-first breakdown of optimisation fundamentals in machine learning.
+
+- ⚽ **[Football Data Visualisation](https://github.com/HackrLife/football-data-visualisation-tutorial)**  
+  Python-based analysis and visual narratives built on football statistics.
+
+### Current interests
+- AI evaluation and model behaviour
+- Digital transformation through applied AI
+- Explainable, intuition-led ML learning
+- Lightweight tools and research workflows
+
+This repository reflects **active thinking and experimentation**, not polished products.
