@@ -24,7 +24,7 @@ visualisation, and storytelling using real-world sports data.
   Research reading, annotation, and synthesis workflows for technical papers.
   
 - **[PaperMind](https://github.com/HackrLife/PaperMind)**  
-  A experimental agentic tool to synthesise research papers (but not better than notebooklm
+  Experimental agentic tool to synthesise research papers (but not better than notebooklm)
 
 - **[Regression Modeling in Python](https://github.com/HackrLife/Regression-Modeling-on-Python)**  
   Practical regression techniques with notebooks and clear explanations.
