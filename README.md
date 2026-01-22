@@ -19,16 +19,20 @@ A recurring hobby area is **football data analysis**, where I explore modeling,
 visualisation, and storytelling using real-world sports data.
 
 ### Selected projects
-- 🧠 **[PaperMind](https://github.com/HackrLife/PaperMind)**  
+
+- **[Research Annotaitons](https://github.com/HackrLife/Paper-Annotation)**  
+  Research reading, annotation, and synthesis workflows for technical papers.
+  
+- **[PaperMind](https://github.com/HackrLife/PaperMind)**  
   Research reading, annotation, and synthesis workflows for technical papers.
 
-- 📈 **[Regression Modeling in Python](https://github.com/HackrLife/Regression-Modeling-on-Python)**  
+- **[Regression Modeling in Python](https://github.com/HackrLife/Regression-Modeling-on-Python)**  
   Practical regression techniques with notebooks and clear explanations.
 
-- ⚙️ **[Cost, Loss & Gradient Descent](https://github.com/HackrLife/Cost-Function-Loss-Function-and-Gradient-Descent)**  
+- **[Cost, Loss & Gradient Descent](https://github.com/HackrLife/Cost-Function-Loss-Function-and-Gradient-Descent)**  
   Intuition-first breakdown of optimisation fundamentals in machine learning.
 
-- ⚽ **[Football Data Visualisation](https://github.com/HackrLife/football-data-visualisation-tutorial)**  
+- **[Football Data Visualisation](https://github.com/HackrLife/football-data-visualisation-tutorial)**  
   Python-based analysis and visual narratives built on football statistics.
 
 ### Current interests
