@@ -20,7 +20,7 @@ visualisation, and storytelling using real-world sports data.
 
 ### Selected projects
 
-- **[Research Annotaitons](https://github.com/HackrLife/Paper-Annotation)**  
+- **[Research Annotations](https://github.com/HackrLife/Paper-Annotation)**  
   Research reading, annotation, and synthesis workflows for technical papers.
   
 - **[PaperMind](https://github.com/HackrLife/PaperMind)**  
