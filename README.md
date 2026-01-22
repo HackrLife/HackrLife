@@ -2,7 +2,7 @@
 
 ## Hi there , I am Dev👋
 
-My research interests sit at the intersection of **AI and digital transformation** — 
+My current interests sit at the intersection of **AI and digital transformation** — 
 how AI systems are designed, evaluated, and applied at scale in real organisations.
 
 By day, I lead **AI go-to-market initiatives at Google**, working on strategy, adoption,
