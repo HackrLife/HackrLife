@@ -23,6 +23,9 @@ visualisation, and storytelling using real-world sports data.
 - **[Research Annotations](https://github.com/HackrLife/Paper-Annotation)**  
   Research reading, annotation, and synthesis workflows for technical papers.
   
+- **[Research Projects](https://github.com/HackrLife/Research-Projects)**  
+  Research Projects on model evals, cognitive effect and measurement frameworks arround LLMs
+  
 - **[PaperMind](https://github.com/HackrLife/PaperMind)**  
   Experimental agentic tool to synthesise research papers (but not better than notebooklm)
 
