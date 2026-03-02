@@ -10,10 +10,12 @@ and execution of AI across businesses.
 
 Outside work, my hands-on focus is **Python, data modeling, and experimentation**.
 I use GitHub as a working space for:
-- research annotations
+- Research annotations
 - Python notebooks
-- applied ML intuition
-- small tools and experiments
+- Applied ML intuition
+- Agentic workflows/ Agentic architecture
+- SaaS Tooling
+- Prodcut and Data Experiments
 
 A recurring hobby area is **football data analysis**, where I explore modeling,
 visualisation, and storytelling using real-world sports data.
