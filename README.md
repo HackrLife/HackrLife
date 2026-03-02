@@ -15,7 +15,7 @@ I use GitHub as a working space for:
 - Applied ML intuition
 - Agentic workflows/ Agentic architecture
 - SaaS Tooling
-- Prodcut and Data Experiments
+- Product and Data Experiments
 
 A recurring hobby area is **football data analysis**, where I explore modeling,
 visualisation, and storytelling using real-world sports data.
