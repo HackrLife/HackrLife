@@ -8,7 +8,6 @@ Working automations and the systems behind them: what triggers them, what each s
 
 - **[Automations](https://github.com/HackrLife/Automations)** – every n8n automation I publish, one folder each, tested on live data, with a full tutorial.
 - **[Agent Lab](https://github.com/HackrLife/Hackrlife-Agent-Lab)** – small-business agents you can run live at [agents.hackrlife.com](https://agents.hackrlife.com).
-- **[What Got Funded](https://github.com/HackrLife/What-Got-Funded)** – weekly startup-funding intelligence built from 343 public news sources across 74 markets, with the full method and source registry.
 - **[Revenue Systems](https://github.com/HackrLife/Revenue-Systems)** – papers and frameworks on demand generation, product-led growth and sales operations.
 - **[Architecture](https://github.com/HackrLife/Architecture)** – blueprints for AI agents, PLG loops and growth plays.
 - **[Privilege Action Agent](https://github.com/HackrLife/Privilege-Action-Agent)** – a credential broker: agents propose an action, a second agent reviews it, and the broker decides whether it runs.
